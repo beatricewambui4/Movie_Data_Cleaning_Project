@@ -19,7 +19,7 @@ The goal was to improve data quality by handling missing values, standardizing c
 - Exported a clean dataset for analysis
 
 ## Output
-- clean_movie_data.csv
+- clean_movie_data.csv (https://github.com/beatricewambui4/Movie_Data_Cleaning_Project/blob/main/clean_movie_data.csv)
 
 ## Author
 Beatrice Wambui Wakonyo
